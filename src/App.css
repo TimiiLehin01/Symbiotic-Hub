@@ -497,3 +497,43 @@ h1 {
     padding: 14px;
   }
 }
+
+@media (max-width: 768px) {
+  .features-grid {
+    grid-template-columns: 1fr;
+  }
+  .playbook-grid {
+    grid-template-columns: 1fr;
+  }
+  .hero-inner {
+    text-align: center;
+    align-items: center;
+  }
+  .title {
+    font-size: 24px;
+  }
+  .lead {
+    font-size: 14px;
+  }
+  .brand-text .brand-name {
+    font-size: 16px;
+  }
+}
+
+@media (max-width: 480px) {
+  .hero-cta {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+  .nav-inner {
+    padding: 12px 18px;
+  }
+  .hero-card {
+    padding: 14px;
+  }
+}
