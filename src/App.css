@@ -404,15 +404,11 @@ h1 {
   }
 }
 
+/* For tablets and small laptops */
 @media (max-width: 992px) {
   .hero-inner {
     flex-direction: column;
-    align-items: center;
-    text-align: center;
-  }
-  .hero-cta {
-    justify-content: center;
-    flex-wrap: wrap;
+    align-items: flex-start;
   }
   .hero-card {
     width: 100%;
@@ -429,16 +425,6 @@ h1 {
   }
   .nav-toggle {
     display: block;
-    background: transparent;
-    border: none;
-    color: inherit;
-    cursor: pointer;
-  }
-  .nav .nav-inner {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 12px;
   }
   .nav-links.open {
     display: flex;
@@ -449,33 +435,47 @@ h1 {
     background: #062026;
     padding: 12px;
     border-radius: 8px;
-    z-index: 100;
-  }
-  .glossary {
-    margin: 0 20px;
   }
 }
 
-@media (max-width: 600px) {
+/* ✅ Phones (portrait) */
+@media (max-width: 768px) {
   .features-grid {
     grid-template-columns: 1fr;
   }
   .playbook-grid {
     grid-template-columns: 1fr;
   }
-  .title {
-    font-size: clamp(18px, 6vw, 24px);
+  .hero-inner {
+    text-align: center;
+    align-items: center;
   }
-  .hero p {
-    font-size: 0.95rem;
+  .title {
+    font-size: 24px;
+  }
+  .lead {
+    font-size: 14px;
+  }
+  .brand-text .brand-name {
+    font-size: 16px;
+  }
+}
+
+/* ✅ Very small phones (320px–400px) */
+@media (max-width: 480px) {
+  .hero-cta {
+    flex-direction: column;
+    gap: 10px;
+    width: 100%;
+  }
+  .btn {
+    width: 100%;
+    text-align: center;
+  }
+  .nav-inner {
+    padding: 12px 18px;
   }
   .hero-card {
     padding: 14px;
-  }
-  .brand-text .brand-name {
-    font-size: 14px;
-  }
-  .glossary {
-    margin: 0 12px;
   }
 }
