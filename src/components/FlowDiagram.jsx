@@ -32,7 +32,7 @@ export default function FlowDiagram() {
             </marker>
           </defs>
 
-          {/* nodes */}
+          
           <g className="node" id="stakers">
             <rect x="30" y="60" rx="12" ry="12" width="160" height="80" />
             <text x="110" y="110" textAnchor="middle" className="node-text">
@@ -59,9 +59,7 @@ export default function FlowDiagram() {
             <text x="800" y="110" textAnchor="middle" className="node-text">
               Networks
             </text>
-          </g>
-
-          {/* connecting paths with animated circle */}
+          </g>          
           <path
             d="M190 100 C230 100 250 100 250 100"
             className="flow-path"
@@ -87,7 +85,7 @@ export default function FlowDiagram() {
             markerEnd="url(#arrow)"
           />
 
-          {/* moving dots */}
+          
           <circle className="dot d1" cx="60" cy="100" r="6" fill="#1dbf73" />
           <circle className="dot d2" cx="300" cy="80" r="6" fill="#1dbf73" />
           <circle className="dot d3" cx="520" cy="100" r="6" fill="#1dbf73" />
